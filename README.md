@@ -25,7 +25,7 @@ No build step or install needed. Download the repo and open `index.html` in a br
 
 ## Built with
 Frontend: HTML5, CSS3, vanilla JavaScript
-Development Workflow: Iterative AI assisted rapid prototyping (Gemini and Claude)
+Development Workflow: Iterative AI assisted rapid prototyping (Gemini and Claude).
 
 
 ## License
