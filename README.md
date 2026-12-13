@@ -24,7 +24,9 @@ A browser tool for tracking and visualizing who sings or raps how much in a song
 No build step or install needed. Download the repo and open `index.html` in a browser. An internet connection is needed for the pie chart (Chart.js is loaded from a CDN).
 
 ## Built with
-HTML, CSS and vanilla JavaScript, plus [Chart.js](https://www.chartjs.org/) for the pie chart.
+Frontend: HTML5, CSS3, vanilla JavaScript
+Development Workflow: Iterative AI assisted rapid prototyping (Gemini and Claude)
+
 
 ## License
 © 2026 Kshittij Krishnan (intecodesk). All rights reserved. See [LICENSE](LICENSE.txt).
